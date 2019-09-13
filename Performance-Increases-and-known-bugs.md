@@ -16,6 +16,12 @@ Here are some known problems and solutions:
 * Screen flickering/overlay glitches, and black bar: Try enabling External Frame Buffer (XFB):
 ![](https://i.imgur.com/oNjJl8w.png)
 
+* Prime 2 Scan Visor not working: Disable EFB to Texture, as this breaks Prime 2's scan visor.
+![](https://i.imgur.com/3ZSeIBU.png)
+
+Sometimes this setting is required to prevent crashes/glitches, so a work-around is binding a key to toggle EFB To Texture by going to `Options > HotKeys > Graphics`:
+![](https://i.imgur.com/sE4YnEL.png)
+
 # Performance Increases
 
 Once again, people get different results on different hardware, but there are some known speedups.
