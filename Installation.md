@@ -33,4 +33,4 @@ Here you can change your control profile, create a new one or modify an existing
 ***
 
 # Guide to solving glitches and improving performance
-todo: add page
+https://github.com/shiiion/Ishiiruka/wiki/Performance-Increases-and-known-bugs
