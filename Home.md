@@ -1,7 +1,8 @@
 This is the guide to using PrimeHack and getting the best experience out of [Metroid Prime: Trilogy](https://wiki.dolphin-emu.org/index.php?title=Metroid_Prime:_Trilogy) on Dolphin!
 
 # Contents
-* To be finished
+* [Installation Guide](https://github.com/shiiion/Ishiiruka/wiki/Installation)
+* [Performance Increases and Bug Fixes](https://github.com/shiiion/Ishiiruka/wiki/Performance-Increases-and-known-bugs)
 
 ## Discord
 https://discord.gg/tchQne2
