@@ -43,3 +43,9 @@ Once again, people get different results on different hardware, but there are so
 * **Anti-Aliasing**, on some computers, this setting can really destroy performance. If you're having issues, try reducing it. (I personally disable it entirely and my game looks great)
 
 ![](https://i.imgur.com/MvMLjmh.png)
+
+# Known Bugs
+This is a list of some bugs we're aware of and planning to fix. If there are any missing, please report them on the [PrimeHack Discord](https://discord.gg/tchQne2).
+* Camera Free movement during puzzles (Prime 3)
+* Camera doesn't track certain targets while moving.
+* Broken camera in Meta Ridley fight (Prime 3)
