@@ -1,6 +1,6 @@
 # PrimeHack isn't working because of....
 
-This could be for many reasons, however, these are the most common problems:
+These are the most common problems:
 * Cheats need to be enabled `Config > General`
 * The sensor bar position must be a the top. `Config > Wii > Sensor Bar Position`
 * If your PrimeHack settings aren't working, the file may have broken. This can be solved by deleting `hack_config.ini`, which is in the same folder as Dolphin.exe
