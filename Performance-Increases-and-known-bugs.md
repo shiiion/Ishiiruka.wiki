@@ -49,3 +49,4 @@ This is a list of some bugs we're aware of and planning to fix. If there are any
 * Camera Free movement during puzzles (Prime 3)
 * Camera doesn't track certain targets while moving.
 * Broken camera in Meta Ridley fight (Prime 3)
+* FOV slider allows visual bugs. To solve this, don't exceed 101 for MP1/2 and don't exceed 94 for MP3
