@@ -1,12 +1,25 @@
 [A video guide is available here.](https://youtu.be/SFbbkLivZlk)
+# Manual
+You can download PrimeHack Ishiiruka from here:
+https://github.com/shiiion/Ishiiruka/releases
+
 # Using PrimeHack Updater
 To automatically install/update PrimeHack, download and run [PrimeHack Updater from here](https://github.com/SirMangler/PrimeHack-Updater/releases) in it's own folder.
 ![](https://i.imgur.com/MiLJoQH.png)
 
-If there are any errors, would like to disable QuickLaunch, or you would like to redownload PrimeHack, simply delete `version.txt`
+## Editing the Updater.cfg to use Ishiiruka
+
+In the same folder as PrimeHack Updater.exe there will be an `updater.cfg` file once you ran the updater.
+Inside are three options:
+* `version` This is where the Updater stores the current version. I recommend you don't edit this.
+* `isopath` This is where the Updater store's your ISO path. You can delete this to make it re-prompt you.
+* `mainbranch` This option decides whether you're on the main branch (Qt) or Ishiiruka. Change this to **false**
+
+You must change `mainbranch` to `mainbranch=False` in order to make the updater use Ishiiruka instead.
+
 
 Alternatively, you can download PrimeHack directly from here:
-https://github.com/shiiion/Ishiiruka/releases
+
 
 ***
 ## Adding/Running [Metroid Prime: Trilogy](https://wiki.dolphin-emu.org/index.php?title=Metroid_Prime:_Trilogy)
