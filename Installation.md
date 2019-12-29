@@ -18,9 +18,6 @@ Inside are three options:
 You must change `mainbranch` to `mainbranch=False` in order to make the updater use Ishiiruka instead.
 
 
-Alternatively, you can download PrimeHack directly from here:
-
-
 ***
 ## Adding/Running [Metroid Prime: Trilogy](https://wiki.dolphin-emu.org/index.php?title=Metroid_Prime:_Trilogy)
 To run Metroid Prime: Trilogy, select the **Open** button, or add your ISO/WBFS to a Games folder, which you can create here:
@@ -35,14 +32,25 @@ https://dolphin-emu.org/docs/guides/ripping-games/
 
 # Control Profiles
 ## PrimeHack & FPS Settings
-To modify the PrimeHack settings, go to `PrimeHack Settings > All Settings`
-![](https://i.imgur.com/3JCpIcT.png)
+To modify the PrimeHack settings, go to `Controllers > Emulated Wii Remote Configure > PrimeHack`
 
-## Keyboard Controls
-To modify the Keyboard controls, go to `Controllers > Emulated Wii Remote Configure`.
-Here you can change your control profile, create a new one or modify an existing one.
-![](https://i.imgur.com/cDnFikq.png)
+### Beams & Visors
+To select your Beams and Visors, you must press the respective bind in the controls below. For example, by default, Beam 1 is `1`, and Scan Visor is `E + 1`
 
+Regular/wiimote controls are in the `General and Options` and `Extension` for Nunchuk.
+![](https://i.imgur.com/uI17w89.png)
+
+# Prime 3 Motion Controls
+There's no perfect setup for this. However this setup does seem to be tolerable for passing the motion puzzles in Prime 3.
+![](https://i.imgur.com/paCV7Lo.png)
+***
+
+
+## Unwanted Dolphin Defaults
+PrimeHack has default settings. If you've ran Dolphin before installing PrimeHack, you won't have them. Hit this button to restore them. Some Dolphin Default settings can cause issues with PrimeHack, such as the IR Point settings.
+
+
+![](https://i.imgur.com/xhU0pIO.png)
 
 ***
 
