@@ -1,8 +1,6 @@
 # PrimeHack isn't working because of....
 
 These are the most common problems:
-* Cheats need to be enabled `Config > General`
-* The sensor bar position must be a the top. `Config > Wii > Sensor Bar Position`
 * I cannot select my visor/beams! Please refer to [PrimeHack's settings to select your beam/visor buttons.](https://github.com/shiiion/Ishiiruka/wiki/Installation#primehack--fps-settings)
 
 # Visual Glitches
